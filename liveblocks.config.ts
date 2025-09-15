@@ -14,6 +14,21 @@ declare global {
     Storage: {
       layers: LiveMap<string, LiveObject<Layer>>;
       layerIds: LiveList<string>;
+      // Storage para salas compartilhadas
+      sharedRooms: LiveList<LiveObject<{
+        id: string;
+        name: string;
+        type: "public" | "private";
+        createdAt: number;
+        lastAccessed: number;
+        participantCount: number;
+        ownerId: string;
+        isActive: boolean;
+      }>>;
+      currentUser: LiveObject<{
+        id: string;
+        name: string;
+      }>;
     };
   }
 }

@@ -50,25 +50,11 @@ type Props = {
 
 export default function Whiteboard({ roomId, onBack }: Props) {
     return (
-        <RoomProvider
-            id={roomId}
-            initialPresence={{
-                selection: [],
-                cursor: null,
-                pencilDraft: null,
-                penColor: null,
-            }}
-            initialStorage={{
-                layers: new LiveMap<string, LiveObject<Layer>>(),
-                layerIds: new LiveList([]),
-            }}
-        >
-            <div className={styles.container}>
-                <ClientSideSuspense fallback={<Loading />}>
-                    <Canvas onBack={onBack} />
-                </ClientSideSuspense>
-            </div>
-        </RoomProvider>
+        <div className={styles.container}>
+            <ClientSideSuspense fallback={<Loading />}>
+                <Canvas onBack={onBack} />
+            </ClientSideSuspense>
+        </div>
     );
 }
 

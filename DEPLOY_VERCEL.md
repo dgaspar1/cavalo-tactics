@@ -21,12 +21,12 @@ Este guia explica como fazer o deploy da aplicação Next.js com Liveblocks no V
 
 ### 2. Configurar as Chaves no Projeto
 
-Crie um arquivo `.env.local` na raiz do projeto:
+Crie um arquivo `.env.local` na raiz do projeto com suas chaves do Liveblocks:
 
 ```bash
 # .env.local
-LIVEBLOCKS_SECRET_KEY=sua_chave_secreta_aqui
-LIVEBLOCKS_PUBLIC_KEY=sua_chave_publica_aqui
+LIVEBLOCKS_SECRET_KEY=cole_sua_chave_secreta_aqui
+LIVEBLOCKS_PUBLIC_KEY=cole_sua_chave_publica_aqui
 ```
 
 ## 🚀 Deploy no Vercel
@@ -62,8 +62,8 @@ No painel da Vercel:
 
 | Nome                    | Valor                    | Ambiente                         |
 | ----------------------- | ------------------------ | -------------------------------- |
-| `LIVEBLOCKS_SECRET_KEY` | `sua_chave_secreta_aqui` | Production, Preview, Development |
-| `LIVEBLOCKS_PUBLIC_KEY` | `sua_chave_publica_aqui` | Production, Preview, Development |
+| `LIVEBLOCKS_SECRET_KEY` | `cole_sua_chave_secreta_aqui` | Production, Preview, Development |
+| `LIVEBLOCKS_PUBLIC_KEY` | `cole_sua_chave_publica_aqui` | Production, Preview, Development |
 
 ### 4. Configurações do Projeto
 

@@ -25,8 +25,8 @@ Crie um arquivo `.env.local` na raiz do projeto:
 
 ```bash
 # .env.local
-LIVEBLOCKS_SECRET_KEY=sk_live_xxxxxxxxxxxxxxxxxxxxxxxx
-LIVEBLOCKS_PUBLIC_KEY=pk_live_xxxxxxxxxxxxxxxxxxxxxxxx
+LIVEBLOCKS_SECRET_KEY=sua_chave_secreta_aqui
+LIVEBLOCKS_PUBLIC_KEY=sua_chave_publica_aqui
 ```
 
 ## 🚀 Deploy no Vercel
@@ -60,10 +60,10 @@ No painel da Vercel:
 1. Vá para **Settings** > **Environment Variables**
 2. Adicione as seguintes variáveis:
 
-| Nome                    | Valor                              | Ambiente                         |
-| ----------------------- | ---------------------------------- | -------------------------------- |
-| `LIVEBLOCKS_SECRET_KEY` | `sk_live_xxxxxxxxxxxxxxxxxxxxxxxx` | Production, Preview, Development |
-| `LIVEBLOCKS_PUBLIC_KEY` | `pk_live_xxxxxxxxxxxxxxxxxxxxxxxx` | Production, Preview, Development |
+| Nome                    | Valor                    | Ambiente                         |
+| ----------------------- | ------------------------ | -------------------------------- |
+| `LIVEBLOCKS_SECRET_KEY` | `sua_chave_secreta_aqui` | Production, Preview, Development |
+| `LIVEBLOCKS_PUBLIC_KEY` | `sua_chave_publica_aqui` | Production, Preview, Development |
 
 ### 4. Configurações do Projeto
 

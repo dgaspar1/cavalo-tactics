@@ -126,3 +126,24 @@ export enum CanvasMode {
    */
   Pencil,
 }
+
+export enum RoomType {
+  Public = "public",
+  Private = "private",
+}
+
+export type Room = {
+  id: string;
+  name: string;
+  type: RoomType;
+  createdAt: Date;
+  lastAccessed: Date;
+  participantCount: number;
+  isOwner: boolean;
+};
+
+export type RoomListState = {
+  rooms: Room[];
+  currentRoomId: string | null;
+  isLoading: boolean;
+};

@@ -16,8 +16,9 @@ export default async function auth(req: NextApiRequest, res: NextApiResponse) {
     `user-${Math.floor(Math.random() * 10)}`
   );
 
-  // Use a naming pattern to allow access to rooms with a wildcard
-  session.allow(`liveblocks:examples:*`, session.FULL_ACCESS);
+  // Allow access to all rooms (for this demo)
+  // In production, you should implement proper room access control
+  session.allow(`*`, session.FULL_ACCESS);
 
   const { status, body } = await session.authorize();
   res.status(status).end(body);

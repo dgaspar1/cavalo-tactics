@@ -1,0 +1,89 @@
+.container {
+  --color-surface-canvas: #eee;
+  --color-surface-panel: #fff;
+  --color-surface-subtle: #f3f3f3;
+  --color-divider: #eee;
+  --color-foreground-600: #333;
+  --color-foreground-500: #444;
+  --color-foreground-400: #555;
+  --color-foreground-300: #666;
+  --color-foreground-200: #888;
+  --color-foreground-100: #999;
+  --color-primary: #0044ff;
+  --color-white: #fff;
+  --shadow-popup: 0px 2px 4px rgba(0, 0, 0, 0.1),
+    0px 0px 0px 1px rgba(0, 0, 0, 0.05);
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  z-index: 1000;
+}
+
+.backButton {
+  background-color: rgba(255, 255, 255, 0.9);
+  color: #374151;
+  border: 1px solid #d1d5db;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.backButton:hover {
+  background-color: rgba(255, 255, 255, 1);
+  border-color: #9ca3af;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.canvas {
+  flex: 1;
+  background-color: var(--color-surface-canvas);
+  /**
+    https://stackoverflow.com/questions/48124372/pointermove-event-not-working-with-touch-why-not
+
+    After a short period of time, the (mobile) browser will claim the pointermove event for "native" behavior like panning the page.
+
+    The designed, simple solution is to use the css property touch-action and set it to none on the container that has the event handler.
+   */
+  touch-action: none;
+  position: relative;
+}
+
+.renderer_svg {
+  width: 100%;
+  height: 100%;
+}
+
+.selection_net {
+  fill: var(--color-primary);
+  fill-opacity: 0.05;
+  stroke: var(--color-primary);
+  stroke-width: 0.5;
+}
+
+.loading {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  place-content: center;
+  place-items: center;
+  background-color: var(--color-surface-canvas);
+}
+
+.loading img {
+  width: 64px;
+  height: 64px;
+  opacity: 0.2;
+}
